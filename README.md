@@ -135,7 +135,10 @@ dudu standar hyphenation resmi basa Jawa.
 ## Instalasi ing LibreOffice
 
 1. Bukak **Tools → Extension Manager**.
-2. Klik **Add**, pilih `dist/KamusBasaJawa-1.0.0.oxt`.
+2. Klik **Add**, banjur pilih `KamusBasaJawa-1.0.0.oxt`. File iki bisa
+   diundhuh saka
+   [GitHub Releases](https://github.com/lantip/spell-check-basa-jawa-libreoffice/releases/latest)
+   utawa saka `dist/` yen mbangun dhewe.
 3. Bukak LibreOffice maneh.
 4. Pilih teks Jawa, banjur setel basa dadi **Javanese (jv-ID)** ing status
    bar utawa **Tools → Language → For Selection**.
@@ -145,6 +148,25 @@ dudu standar hyphenation resmi basa Jawa.
 
 Yen basa Jawa durung katon ing dhaptar basa, instal paket basa LibreOffice
 sing cocog utawa tambahake `jv-ID` minangka basa dokumen.
+
+## Rilis
+
+Rilis digawe kanthi tag `v<versi>`, contone `v1.0.0`. Workflow
+`.github/workflows/release.yml` mbangun lan nguji kamus, mriksa versi ing
+`description.xml`, banjur nggawe GitHub Release kanthi lampiran
+`KamusBasaJawa-<versi>.oxt`.
+
+Sadurunge tag, pesthekake `VERSION` ing `Makefile` lan `<version>` ing
+`description.xml` padha. Banjur:
+
+```sh
+git tag -a v1.0.0 -m "Kamus Basa Jawa 1.0.0"
+git push origin v1.0.0
+```
+
+Saben push lan pull request uga mbangun OXT minangka artifact Actions sing
+bisa diundhuh sajrone 30 dina. Releases tetep dadi cara utama kanggo
+pangguna amarga ora butuh akun GitHub lan ora kadaluwarsa.
 
 ## Watesan
 
@@ -165,4 +187,4 @@ Kode, skrip build, aturan afiks, lan generator hyphenation: **MIT**
 (ndeleng `LICENSE`). Data kamus asale saka Bausastra Jawa; atribusi lan
 cathetan lisensi ana ing [`NOTICE.md`](NOTICE.md).
 
-Proyek iki ora proyek resmi LibreOffice.
+Proyek iki dudu proyek resmi LibreOffice.
