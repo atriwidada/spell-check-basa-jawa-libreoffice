@@ -1,0 +1,167 @@
+# Javanese (jv_ID) Hunspell affix file
+# SPDX-License-Identifier: MIT
+#
+# The flag names are two characters because this file uses FLAG long.
+# Prefixes and suffixes are cross-product enabled so that forms such as
+# ka- + budaya + -an (kabudayan) and paN- + tulis + -an (panulisan) are
+# accepted from a single root entry.
+
+SET UTF-8
+FLAG long
+TRY aeioubcdfghjklmnpqrstvwxyz
+
+# Fold the 1939 diacritics (and the ě/ĕ variants) to plain e.
+# The dictionary itself is ASCII, so both taling and pepet are accepted.
+ICONV 10
+ICONV é e
+ICONV è e
+ICONV ê e
+ICONV ě e
+ICONV ĕ e
+ICONV É E
+ICONV È E
+ICONV Ê E
+ICONV Ě E
+ICONV Ĕ E
+
+# ---------------------------------------------------------------------------
+# Prefixes
+# ---------------------------------------------------------------------------
+
+# N- (ngoko verb prefix).  The allomorph depends on the root's first letter.
+PFX N0 Y 12
+PFX N0 p m p
+PFX N0 f m f
+PFX N0 w m w
+PFX N0 0 m b
+PFX N0 t n t
+PFX N0 0 n d
+PFX N0 s ny s
+PFX N0 c ny c
+PFX N0 0 n j
+PFX N0 k ng k
+PFX N0 h ng h
+PFX N0 0 ng [aeiougrly]
+
+# nge- is used with monosyllabic roots (bor -> ngebor, es -> nges).
+PFX N1 Y 2
+PFX N1 0 nge [bcdfghjklmnpqrstvwxyz]
+PFX N1 0 ng [aeiou]
+
+# paN- (nominalising/agent prefix).  Same allomorphy as N-, with pa-.
+PFX PN Y 12
+PFX PN p pam p
+PFX PN f pam f
+PFX PN w pam w
+PFX PN 0 pam b
+PFX PN t pan t
+PFX PN 0 pan d
+PFX PN s pany s
+PFX PN c pany c
+PFX PN 0 pan j
+PFX PN k pang k
+PFX PN h pang h
+PFX PN 0 pang [aeiougrly]
+
+# The remaining prefixes do not have nasal allomorphs.
+PFX D0 Y 1
+PFX D0 0 di .
+PFX T0 Y 1
+PFX T0 0 tak .
+PFX K0 Y 1
+PFX K0 0 kok .
+PFX KA Y 1
+PFX KA 0 ka .
+PFX KE Y 1
+PFX KE 0 ke .
+PFX SA Y 1
+PFX SA 0 sa .
+PFX PA Y 1
+PFX PA 0 pa .
+PFX PI Y 1
+PFX PI 0 pi .
+PFX PR Y 1
+PFX PR 0 pra .
+PFX A0 Y 1
+PFX A0 0 a .
+PFX MA Y 1
+PFX MA 0 ma .
+PFX TA Y 1
+PFX TA 0 ta .
+PFX KU Y 1
+PFX KU 0 kuma .
+
+# ---------------------------------------------------------------------------
+# Suffixes
+# ---------------------------------------------------------------------------
+
+# -i (applicative/locative).  Vowel-final roots take an allomorph.
+SFX S0 Y 4
+SFX S0 0 i [bcdfghjklmnpqrstvwxyz]
+SFX S0 0 ni [aeo]
+SFX S0 i eni i
+SFX S0 u oni u
+
+# -ake (ngoko causative).
+SFX S1 Y 4
+SFX S1 0 ake [bcdfghjklmnpqrstvwxyz]
+SFX S1 0 kake [aeo]
+SFX S1 i ekake i
+SFX S1 u okake u
+
+# -aken (krama causative).
+SFX S2 Y 4
+SFX S2 0 aken [bcdfghjklmnpqrstvwxyz]
+SFX S2 0 kaken [aeo]
+SFX S2 i ekaken i
+SFX S2 u okaken u
+
+# -a (imperative).
+SFX S3 Y 1
+SFX S3 0 a .
+
+# -an (nominaliser).  a -> n, i -> en, u -> on.
+SFX S4 Y 5
+SFX S4 0 an [bcdfghjklmnpqrstvwxyz]
+SFX S4 0 n a
+SFX S4 i en i
+SFX S4 u on u
+SFX S4 0 an [eo]
+
+# -en (imperative passive).  a -> nen, i -> inen, u -> onen.
+SFX S5 Y 5
+SFX S5 0 en [bcdfghjklmnpqrstvwxyz]
+SFX S5 0 nen a
+SFX S5 i inen i
+SFX S5 u onen u
+SFX S5 0 nen [eo]
+
+# -e / -ne (possessive/linker).
+SFX S6 Y 2
+SFX S6 0 e [bcdfghjklmnpqrstvwxyz]
+SFX S6 0 ne [aeiou]
+
+# -ane (possessive variant after consonants).
+SFX S7 Y 1
+SFX S7 0 ane [bcdfghjklmnpqrstvwxyz]
+
+# -na (dialectal/literary possessive variant).
+SFX S8 Y 1
+SFX S8 0 na [aeiou]
+
+# -ana (literary locative).
+SFX S9 Y 1
+SFX S9 0 ana .
+
+# Possessive pronouns and the krama possessive.
+SFX SC Y 1
+SFX SC 0 ku .
+SFX SD Y 1
+SFX SD 0 mu .
+SFX SE Y 1
+SFX SE 0 ipun .
+
+# -ing / -ning (genitive linker, as in kratoning, omahing, seganing).
+SFX SF Y 2
+SFX SF 0 ing [bcdfghjklmnpqrstvwxyz]
+SFX SF 0 ning [aeiou]

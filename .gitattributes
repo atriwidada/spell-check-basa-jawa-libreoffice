@@ -1,0 +1,7 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Cached sastra.org pages: keep byte-for-byte, including their CRLF endings.
+# Git's text=auto normalization is fine for the generated TSV/scripts, but
+# the raw HTML is source data and should not be rewritten by checkout.
+data/raw/*.html -text

@@ -1,0 +1,2 @@
+Javanese spellchecker and hyphenation dictionary for LibreOffice,
+based on Bausastra Jawa (Poerwadarminta, 1939).

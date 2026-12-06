@@ -1,0 +1,22 @@
+# lemma=accented
+# Taling/pepet readings recovered from the Bausastra headwords.
+# é = taling, ê = pepet.
+
+wewe=wéwé
+kebo=kêbo
+bebek=bébék
+gawe=gawé
+sega=sêga
+abane=abané
+aben=abén
+becik=bêcik
+tembung=têmbung
+srengenge=srêngéngé
+gedhe=gêdhé
+kene=kéné
+dhewe=dhéwé
+esuk=ésuk
+bengi=bêngi
+sesuk=sésuk
+mengko=mêngko
+sore=soré

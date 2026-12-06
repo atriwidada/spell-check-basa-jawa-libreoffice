@@ -1,0 +1,42 @@
+# word=expected-hy-phen-ation
+# Only lexicon words are listed: hyphenation patterns are generated from the
+# lexicon, so generated affix forms are not guaranteed to be fully covered.
+
+mangan=ma-ngan
+tulisan=tu-li-san
+kabudayan=ka-bu-da-yan
+pambangunan=pam-ba-ngu-nan
+pamburu=pam-bu-ru
+pakaryan=pa-kar-yan
+kraton=kra-ton
+sega=se-ga
+nggawa=ngga-wa
+nyapu=nya-pu
+ngirim=ngi-rim
+ngomong=ngo-mong
+tembang=tem-bang
+bangun=ba-ngun
+panggawa=pang-ga-wa
+panulisan=pa-nu-li-san
+kabecikan=ka-be-ci-kan
+kebecikan=ke-be-ci-kan
+paguyuban=pa-gu-yu-ban
+padhusunan=pa-dhu-su-nan
+nggarap=ngga-rap
+nglamar=ngla-mar
+ngrampok=ngram-pok
+nglali=ngla-li
+ngyasa=ngya-sa
+ngebor=nge-bor
+ngelas=nge-las
+ngecet=nge-cet
+ngegas=nge-gas
+maca=ma-ca
+nulis=nu-lis
+njupuk=nju-puk
+nuku=nu-ku
+nandur=nan-dur
+ngombe=ngom-be
+gawan=ga-wan
+balen=ba-len
+tukon=tu-kon

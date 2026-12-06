@@ -1,0 +1,40 @@
+This LibreOffice extension provides a Javanese spellchecker and
+hyphenation dictionary.
+
+The word list is extracted from the 28 sections of Bausastra Jawa by
+W.J.S. Poerwadarminta (Wolters, 1939), digitised by sastra.org. Only
+headword forms are used; definitions, examples, and grammatical prose are
+not included.
+
+The package contains:
+- jv_ID.dic, a Hunspell dictionary of 44,018 lemma forms;
+- jv_ID.aff, affix rules for common Javanese prefixes and suffixes,
+  including N-, nge-, paN-, di-, tak-, kok-, ka-, ke-, sa-, pa-, pi-, pra-,
+  -i, -ake, -aken, -a, -an, -en, -e/-ne, -ane, -na, -ana, -ku, -mu,
+  -ipun, and -ing/-ning;
+- hyph_jv_ID.dic, a generated hyphenation pattern file.
+
+The 1939 orthography is normalised to plain ASCII: ê, è, and é become e;
+apostrophes are removed; hyphenated compounds and reduplications are kept,
+and their component parts are also listed.
+
+Affix flags are intentionally broad. The dictionary favours accepting
+common inflected forms over rejecting them, so some overgenerated forms may
+be accepted. Known bad forms are recorded in tests/reject.txt.
+
+Hyphenation patterns are generated from the lexicon with a maximum-onset
+syllabifier. They cover the listed lemmas well, but generated affix forms
+that are not themselves lemmas may not be hyphenated in full. The patterns
+are conservative and are not a substitute for a formally standardised
+Javanese hyphenation system.
+
+The package does not include definitions, proper nouns, or a complete
+modern vocabulary. Modern loanwords and spellings that are absent from the
+1939 source may be flagged as unknown.
+
+Build the dictionary with `make build`, run the checks with `make test`, and
+build the LibreOffice package with `make oxt`.
+
+License: the code and build tooling are MIT. The dictionary
+data is derived from Bausastra Jawa; see NOTICE.md for attribution and
+licensing details.

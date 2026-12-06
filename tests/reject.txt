@@ -1,0 +1,31 @@
+# Forms that must be rejected.
+# These are nonsense strings and invalid affix combinations, not merely
+# Indonesian words: many Indonesian words are legitimate Javanese loanwords.
+
+xyz
+qwerty
+zzzz
+asdfgh
+tulisxxx
+manganxxx
+nggawax
+mbawax
+ndelokx
+nyapux
+kratoningx
+omahingx
+seganingx
+tukuake
+tukuaken
+tulisann
+pambangunann
+kabudayann
+omahann
+segann
+nyapuu
+ngeborr
+ngecett
+ngelass
+ngirimm
+pandelokk
+panjupukk

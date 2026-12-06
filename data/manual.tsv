@@ -1,0 +1,71 @@
+lemma	flags	notes
+# Manual overrides for the generated lexicon.
+# Empty flags means "accept this form, but do not derive further forms from it".
+# Two-character flags are documented in jv_ID.aff.
+wis		function word
+wae		function word
+lho		function word
+lah		function word
+ta		function word
+kok		function word
+ya		function word
+iya		function word
+aja		function word
+ayo		function word
+mangga		function word
+sumangga		function word
+nuwun		function word
+nyuwun		function word
+matur		function word
+maturnuwun		function word
+sugeng		function word
+wayah		function word
+wingi		function word
+sesuk		function word
+emben		function word
+biyen		function word
+mbiyen		function word
+saiki		function word
+mengko		function word
+enjing		function word
+sore		function word
+dalu		function word
+bengi		function word
+awan		function word
+esuk		function word
+tulisan		explicit derived form
+nggawa		explicit N- form
+njupuk		explicit N- form
+ditulis		explicit di- form
+nulis		explicit N- form
+mangan		explicit N- form
+ngombe		explicit N- form
+nuku		explicit N- form
+nandur		explicit N- form
+nyapu		explicit N- form
+nggarap		explicit N- form
+nglamar		explicit N- form
+ngrampok		explicit N- form
+nglali		explicit N- form
+ngyasa		explicit N- form
+ngebor		explicit nge- form
+ngelas		explicit nge- form
+ngecet		explicit nge- form
+ngegas		explicit nge- form
+panulis		explicit paN- form
+panganan		explicit -an form
+panyapu		explicit paN- form
+pangarang		explicit paN- form
+pamburu		explicit paN- form
+pamaca		explicit paN- form
+pamangan		explicit paN- form
+panulisan		explicit paN- -an form
+pambangunan		explicit paN- -an form
+kabudayan		explicit ka- -an form
+kabecikan		explicit ka- -an form
+kagunan		explicit ka- -an form
+paguyuban		explicit pa- -an form
+pakaryan		explicit pa- -an form
+padhusunan		explicit pa- -an form
+kebecikan		explicit ke- -an form
+kulawarga	D0K0KAKEN0PAPNS0S1S2S3S4S5S6S7SASCSDSESFT0	common word not in the 1939 headword list
