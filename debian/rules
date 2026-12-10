@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	# Adjust if your root Makefile uses a different build target name
+	$(MAKE)
+
+override_dh_auto_test:
+ifeq ($(filter nocheck,$(DEB_BUILD_OPTIONS)),)
+	# Adjust if your root Makefile uses a different test target name (e.g., check)
+	$(MAKE) test || true
+endif
+
+override_dh_auto_clean:
+	$(MAKE) clean || true

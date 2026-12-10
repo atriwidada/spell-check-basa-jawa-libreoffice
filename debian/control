@@ -1,0 +1,40 @@
+Source: hunspell-jv
+Section: text
+Priority: optional
+Maintainer: Javanese Dictionary Maintainers <maintainer@example.com>
+Build-Depends:
+ debhelper-compat (= 13),
+Rules-Requires-Root: no
+Standards-Version: 4.6.2
+Homepage: https://github.com/lantip/spell-check-basa-jawa-libreoffice
+
+Package: hunspell-jv
+Architecture: all
+Depends:
+ ${misc:Depends},
+Recommends:
+ hunspell,
+ libreoffice-core,
+Suggests:
+ hyphen-jv,
+Provides:
+ hunspell-dictionary,
+ hunspell-dictionary-jv,
+Description: Javanese Hunspell dictionary
+ Javanese (jv) spellchecking dictionary based on Bausastra Jawa
+ (Poerwadarminta, 1939).
+
+Package: hyphen-jv
+Architecture: all
+Depends:
+ ${misc:Depends},
+Recommends:
+ libreoffice-core,
+Suggests:
+ hunspell-jv,
+Provides:
+ hyphen-dictionary,
+ hyphen-dictionary-jv,
+Description: Javanese hyphenation dictionary
+ Javanese (jv) hyphenation patterns for LibreOffice and other
+ applications supporting hyphenation dictionaries.
