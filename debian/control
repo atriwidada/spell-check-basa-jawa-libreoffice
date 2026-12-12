@@ -4,6 +4,7 @@ Priority: optional
 Maintainer: Javanese Dictionary Maintainers <maintainer@example.com>
 Build-Depends:
  debhelper-compat (= 13),
+ python3,
 Rules-Requires-Root: no
 Standards-Version: 4.6.2
 Homepage: https://github.com/lantip/spell-check-basa-jawa-libreoffice
